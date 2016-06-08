@@ -4,8 +4,11 @@ Welcome to the chiikumaze wiki!
 ## iPhone & iPad
 1. iOSサポートをダウンロードしてインストールする。
 1. Edit - Project Settings - Editor
-1. Unity Remote - Device
-1. iPhone or iPad を選択する。
+1. Unity Remote - Device - iPhone or iPad を選択する。
+1. Default Behavior Mode - 2D
+1. iPhoneアプリ「Unity Remote 4」を起動する。
+1. iPhoneを横向きにする。
+1. Unityの再生ボタンを押下してアプリを実行。
 
 # 複数の解像度への対応方法
 1. File - Build Settings - Switch Platform
