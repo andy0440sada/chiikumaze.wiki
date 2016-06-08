@@ -10,4 +10,4 @@ Welcome to the chiikumaze wiki!
 # 複数の解像度への対応方法
 1. File - Build Settings - Switch Platform
 
-/Users/andousadayoshi/Desktop/スクリーンショット 2016-06-08 9.31.11.png
+![](https://github.com/andy0440sada/chiikumaze/blob/master/wiki/image/BuildSettings_ios.png)
