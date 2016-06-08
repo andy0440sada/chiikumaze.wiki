@@ -16,4 +16,5 @@ Welcome to the chiikumaze wiki!
 
   [iPhoneのアスペクト比はこちら](http://hacknote.jp/archives/5193/)
 
-1. 黒帯の追加
+1. 黒帯の追加等
+  [チュートリアル参照](https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki/第01回-複数の解像度に対応する（黒帯を追加する）)
