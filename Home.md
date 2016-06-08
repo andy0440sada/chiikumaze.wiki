@@ -14,8 +14,8 @@ Welcome to the chiikumaze wiki!
 	}
 ```
 
-# 実機でのデバッグ方法
-## iPhone & iPad
+## 実機でのデバッグ方法
+### iPhone & iPad
 1. iOSサポートをダウンロードしてインストールする。
 1. Edit - Project Settings - Editor
 1. Unity Remote - Device - iPhone or iPad を選択する。
@@ -26,7 +26,7 @@ Welcome to the chiikumaze wiki!
 
 [Unity Remote 4 の使い方はこちら](http://docs.unity3d.com/ja/current/Manual/UnityRemote4.html)
 
-# 複数の解像度への対応方法
+## 複数の解像度への対応方法
 1. File - Build Settings - Switch Platform
 
   ![](https://github.com/andy0440sada/chiikumaze/blob/master/wiki/image/BuildSettings_ios.png)
