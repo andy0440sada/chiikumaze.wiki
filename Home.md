@@ -1,5 +1,19 @@
 Welcome to the chiikumaze wiki!
 
+# 開発Tips
+## スマートフォン上でオブジェクトをスライドして動かしたい。
+オブジェクトに以下のスクリプトを実装することで実現できます。
+
+```c#
+	void OnMouseDrag() {
+		Vector3 objectPointInScreen = Camera.main.WorldToScreenPoint(this.transform.position);
+		Vector3 mousePointInScreen = new Vector3(Input.mousePosition.x, Input.mousePosition.y, objectPointInScreen.z);
+		Vector3 mousePointInWorld = Camera.main.ScreenToWorldPoint(mousePointInScreen);
+		mousePointInWorld.z = this.transform.position.z;
+		this.transform.position = mousePointInWorld;
+	}
+```
+
 # 実機でのデバッグ方法
 ## iPhone & iPad
 1. iOSサポートをダウンロードしてインストールする。
