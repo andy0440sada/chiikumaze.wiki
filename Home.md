@@ -10,6 +10,8 @@ Welcome to the chiikumaze wiki!
 1. iPhoneを横向きにする。
 1. Unityの再生ボタンを押下してアプリを実行。
 
+[Unity Remote 4 の使い方はこちら](http://docs.unity3d.com/ja/current/Manual/UnityRemote4.html)
+
 # 複数の解像度への対応方法
 1. File - Build Settings - Switch Platform
 
