@@ -11,3 +11,7 @@ Welcome to the chiikumaze wiki!
 1. File - Build Settings - Switch Platform
 
 ![](https://github.com/andy0440sada/chiikumaze/blob/master/wiki/image/BuildSettings_ios.png)
+
+1. Gameビューでアスペクト比を指定する。
+
+[iPhoneのアスペクト比はこちら](http://hacknote.jp/archives/5193/)
