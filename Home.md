@@ -14,6 +14,21 @@ Welcome to the chiikumaze wiki!
 	}
 ```
 
+もしくは以下のコード。
+
+```c#
+	void Update() {
+		if (Input.GetMouseButton(0)) {
+			Vector3 pos = Input.mousePosition;
+			pos.z = this.distanceFromCamera;
+			pos = Camera.main.ScreenToWorldPoint (pos);
+			this.rigidbody.velocity = (pos - this.transform.position) * 10;
+		}
+	}
+```
+
+> オブジェクトとの衝突判定はInput.GetMouseButtonの方がうまくやってくれる。理由は謎。
+
 ## 実機でのデバッグ方法
 ### iPhone & iPad
 1. iOSサポートをダウンロードしてインストールする。
