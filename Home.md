@@ -3,6 +3,7 @@ Welcome to the chiikumaze wiki!
 # 開発Tips
 ## オブジェクトがカメラの外に出たら削除したい。
 カメラと同じ大きさのColliderを配置すると良い。詳細は以下のチュートリアル。
+
 [はじめてのUnity](https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki/第05回-当たり判定とアニメーションイベントとレイヤー)
 
 ## 複数のSpriteを同じクラスにまとめたい。
