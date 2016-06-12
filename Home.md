@@ -67,4 +67,4 @@ Spriteをスライスすると同じクラスにまとまる。
 # 用語集
 ## ViewPort
 カメラが映している範囲のこと。
-
+> [はじめてのUnity](https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki/第09回-プレイヤーの移動制限と様々な修正)
