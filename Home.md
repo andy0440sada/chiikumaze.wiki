@@ -1,5 +1,11 @@
 Welcome to the chiikumaze wiki!
 
+# 初期設定
+## EditorをVSCodeに変更する。
+以下の公式サイト参照。
+
+[Visual Studio Code and Unity](https://code.visualstudio.com/Docs/runtimes/unity)
+
 # 開発Tips
 ## オブジェクトがカメラの外に出たら削除したい。
 カメラと同じ大きさのColliderを配置すると良い。詳細は以下のチュートリアル。
